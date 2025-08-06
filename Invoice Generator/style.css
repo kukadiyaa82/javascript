@@ -1,0 +1,46 @@
+body {
+      background: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .main {
+      width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 25px;
+      box-shadow: 0 0 20px #aaa;
+      text-align: center;
+    }
+    .main h1 {
+      margin-bottom: 20px;
+    }
+    .data {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+    }
+    .data1, .data2 {
+      width: 45%;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      text-align: left;
+    }
+    input {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 10px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+    }
+    .btn {
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 25px;
+      font-weight: bold;
+      border: 1px solid #555;
+      border-radius: 5px;
+      background-color: #f2f2f2;
+      cursor: pointer;
+    }

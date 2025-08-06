@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js"></script>
+    </head>
+<body>
+    <div class="main">
+        <h1>To Do List</h1>
+        <div class="addtask">
+            <button class="btn" onclick="openform()">ADD TASK</button>
+        </div>
+
+        <div class="t-main">
+            <table class="table1" id="table">
+                <thead>
+                    <tr>
+                        <th class="th" id="name">Team member</th>
+                        <th class="th" id="task">Task Description</th>
+                        <th class="th" id="pry">Priority</th>
+                        <th class="th" id="Duedate">Duedate</th>
+                        <th class="th" id="action">Action</th>
+                    </tr>
+                </thead>
+            </table>
+        </div>
+
+        <div class="main1" style="border-radius: 5px; display: none;">
+            <button class="btn-a" style="width: 30px; height: 30px; border-radius: 20px; margin-left: 460px; margin-top: 10px; font-size: large; font-weight: bolder;">x</button>
+            
+            <div class="a1">
+                <label><b>Member name:-</b></label>
+                <input type="text" id="membername" style="margin-left: 100px; height: 25px; font-size: 16px;">
+                <br><br>
+
+                <label><b>Task Description:-</b></label>
+                <input type="text" id="taskdescription" style="margin-left: 80px; height: 25px; font-size: 16px;">
+                <br><br>
+
+                <label><b>Priority:-</b></label>
+                <select id="priority" name="priority" style="margin-left: 155px;">
+                    <option value="">select</option>
+                    <option value="High Priority">High Priority</option>
+                    <option value="Medium Priority">Medium Priority</option>
+                    <option value="Low Priority">Low Priority</option>
+                </select>
+                <br><br>
+
+                <label><b>Date:-</b></label>
+                <input type="date" id="date" style="margin-left: 182px;">
+            </div>
+            <br><br>
+
+            <div class="addlist">
+                <button id="addtolist" class="btn3" onclick="addtolist()" style="height: 35px; width: 110px;">Add to list</button>
+                <button class="btn4" id="clear" style="height: 35px; width: 60px;">Clear</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+.A{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfhy5pXjhyVVeGHAprJCR5ZfmaBdGKcSGTtRNRdmLiRgO7lJNWWNvMiSZpZT8xoN3NJY&usqp=CAU);
+   background-position: center;
+    background-size: cover;
+   margin-left: 375px;
+    margin-top: 30px;
+}
+
+.B{
+    text-align: center;
+    margin-top: 20px;
+    line-height: 40px;
+}
+.C{
+    text-align: center;
+    margin-top: 20px;
+}
+.D{
+    margin-left: 100px;
+    margin-top: 20px;
+    height: 250px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    background: transparent;
+    color:  black;
+
+}

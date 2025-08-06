@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice Generator</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="java.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <h1>Invoice Generator</h1>
+
+  <div class="data">
+    <div class="data1">
+      <label>Purchase Date</label>
+      <input type="text" id="pdate" placeholder="Enter Date">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter Name">
+      <label>SurName</label>
+      <input type="text" id="sname" placeholder="Enter SurName">
+      <label>Mobile Number</label>
+      <input type="text" id="mn" placeholder="Enter Mobile Number">
+      <label>E-mail</label>
+      <input type="text" id="email" placeholder="Enter E-mail">
+      <label>Address</label>
+      <input type="text" id="address" placeholder="Enter Address">
+    </div>
+    <div class="data2">
+      <label>Product Name</label>
+      <input type="text" id="pname" placeholder="Enter Product Name">
+      <label>Product Type</label>
+      <input type="text" id="ptype" placeholder="Enter Product Type">
+      <label>Product Quality</label>
+      <input type="text" id="pquality" placeholder="Enter Product Quality">
+      <label>Product Price</label>
+      <input type="number" id="pprice" placeholder="Enter Product Price">
+      <label>SGST</label>
+      <input type="text" id="sg" value="8%" readonly>
+      <label>CGST</label>
+      <input type="text" id="cg" value="8%" readonly>
+    </div>
+  </div>
+
+  <label>Total Price</label>
+  <input type="text" id="tprice" readonly>
+
+  <div class="btn">
+    <button onclick="generateInvoice()">SUBMIT</button>
+  </div>
+</div>
+
+
+</body>
+</html>

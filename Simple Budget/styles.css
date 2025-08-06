@@ -1,0 +1,93 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    background-color: whitesmoke;
+    margin-left: 500px;
+    margin-top: 100px;
+    box-shadow: 0 0 10px gray;
+}
+
+
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: green;
+    width: 100%;
+    color: white;
+}
+
+.balance{
+    margin-right: 100px;
+    margin-top: 20px;
+}
+
+.balance h4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0px;
+}
+
+.balance h2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0px;
+}
+
+.profitloss{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    width: 200px;
+    line-height: 10px;
+    border-radius: 10px;
+    background-color: white;
+    margin-top: 20px;
+    box-shadow: 0 0 5px gray;
+}
+
+.profitloss h4{
+    font-size: 12px;
+    font-weight: 900;
+    text-align: center;
+    opacity: 0.7;
+}
+
+.parent{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.skill{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+
+.add{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0px;
+    margin-right: 25px;
+    margin-top: 20px;
+}
+
+.btn button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;   
+    width: 170px; 
+    margin-top: 10px;
+    margin-bottom: 20px;
+}

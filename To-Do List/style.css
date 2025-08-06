@@ -1,0 +1,83 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main1 {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid lightblue;
+    height: 350px;
+    width: 500px;
+    background-color: lightblue;
+    padding-left: 10px;
+    display: inline-block;
+    position: relative;
+}
+
+.main h1 {
+    font-weight: 500;
+    font-size: 40px;
+    margin-bottom: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.addtask button {
+    height: 50px;
+    width: 120px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+}
+
+.addlist {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.addlist button {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid whitesmoke;
+}
+
+.t-main {
+    border: 5px solid lightgrey;
+    background-color: grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 700px;
+    height: auto;
+    margin-top: 15px;
+
+}
+
+.th {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.a1 {
+    margin-top: 20px;
+}
+
+.a1 label {
+    font-size: 18px;
+    color: #212529;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+table{
+        border-collapse: collapse;
+        width: 80%;
+        margin: 10px auto 20px;
+}
